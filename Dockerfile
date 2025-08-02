@@ -5,7 +5,7 @@ FROM openjdk:21-jdk
 WORKDIR /app
 
 # Copy and build the JAR
-COPY target/axs-ready-cash-user-1.0.0.jar app.jar
+COPY target/user-1.0.0.jar app.jar
 
 # Expose port
 EXPOSE 8080

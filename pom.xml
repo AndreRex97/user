@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.axs.readycash</groupId>
-	<artifactId>axs-ready-cash-user</artifactId>
+	<artifactId>user</artifactId>
 	<version>1.0.0</version>
 	<name>user-service</name>
 	<description>REST API for retrieving user details</description>
