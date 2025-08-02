@@ -33,7 +33,7 @@ public class UserController {
 
     @PutMapping("/{id}")
     @ApiResponse(responseCode = "0", description = "User updated successfully")
-    @ApiResponse(responseCode = "404", description = "User not found")
+    @ApiResponse(responseCode = "404", description = "User not found in database")
     public ResponseEntity<User> updateUser(@PathVariable Long id, @Valid @RequestBody UserRequestDTO dto){
         User user = new User(dto.getName(), dto.getNric());
         return userService.updateUser(id, user)
